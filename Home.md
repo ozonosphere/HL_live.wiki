@@ -121,7 +121,9 @@ This function returns the discounted cash flow values
     discf.fair_value(data_dic, input_dic)
 This function returns the fair value of the company
 
-
+# Front-end notebook
+* front_end.ipynb is the file that user needs to open in order to perform calculation and presenting results.
+* After the first two tabs which they pull data, user can perform any function he likes in the following tabs.
     
 
 
