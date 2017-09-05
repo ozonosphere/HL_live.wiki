@@ -64,10 +64,10 @@ This is the function that converts a rate into a compounded rate given a frequen
     general.compound_growth_rate(0.06, freq='Monthly', to_annual=False)
 The freq can have any of the following ['Daily','Monthly','Quarterly','Semi_annually'], if to_annual is True then the function is converting a monthly rate to an annual rate.
 
-    discretionary.get_composite_return(data_dic)
+    discretionary_aua.get_composite_return(data_dic)
 This function returns the monthly composite returns of HL funds according to the accumulation and income unit splits and the monthly returns of each funds. (since the last result)
 
-    vantage_aua.get_composite_return(data_dic)
+    vantage_aua.other_funds_composite_return(data_dic)
 This function returns the monthly composite returns of other funds on vantage since the last result.
 
     combined.total_nnb(data_dic, input_dic)
